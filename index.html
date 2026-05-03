@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Pipe Auto-Routing Simulator</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://unpkg.com/three@0.164.1/build/three.min.js"></script>
+  <script src="https://unpkg.com/three@0.164.1/examples/js/controls/OrbitControls.js"></script>
+</head>
+<body>
+  <div id="ui">
+    <h1>SK하이닉스 설비용 3D 배관 Auto-Routing</h1>
+    <p>A* + 내적/외적 기반 충돌 검사로 장애물 회피 최소 비용 경로 탐색</p>
+
+    <div class="row">
+      <label>그리드 크기</label>
+      <input id="gridSize" type="number" value="20" min="8" max="40" />
+      <button id="resetBtn">환경 재생성</button>
+    </div>
+
+    <div class="row">
+      <label>장애물 개수</label>
+      <input id="obstacleCount" type="number" value="18" min="1" max="80" />
+      <button id="spawnBtn">장애물 랜덤 배치</button>
+    </div>
+
+    <div class="row">
+      <label>탐색 가중치</label>
+      <span>직진 비용 <input id="stepCost" type="number" value="1" step="0.1" /></span>
+      <span>꺾임 비용 <input id="turnCost" type="number" value="2" step="0.1" /></span>
+      <span>근접 패널티 <input id="clearanceCost" type="number" value="0.5" step="0.1" /></span>
+    </div>
+
+    <div class="row">
+      <button id="routeBtn">A* 경로 계산</button>
+      <button id="randomEndpointsBtn">시작/도착 랜덤</button>
+      <span id="status">대기 중</span>
+    </div>
+
+    <small>
+      조작: 좌클릭 회전 / 휠 줌 / 우클릭 팬. 시작(초록), 도착(빨강), 배관(파랑)
+    </small>
+  </div>
+
+  <div id="scene"></div>
+  <script src="app.js"></script>
+</body>
+</html>
