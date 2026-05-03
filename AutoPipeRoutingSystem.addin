@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>AutoPipeRoutingSystem</Name>
+    <Assembly>C:\Users\user\source\repos\AutoPipeRoutingSystem\bin\Debug\net10.0-windows\AutoPipeRoutingSystem.dll</Assembly>
+    <AddInId>8A8A67D0-4EB6-4961-B040-6757E45321E7</AddInId>
+    <FullClassName>AutoPipeRoutingSystem.App</FullClassName>
+    <VendorId>HYUNJI</VendorId>
+    <VendorDescription>AutoPipeRoutingSystem Revit Add-in</VendorDescription>
+  </AddIn>
+</RevitAddIns>

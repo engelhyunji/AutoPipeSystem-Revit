@@ -1,0 +1,6 @@
+C:\Users\user\source\repos\AutoPipeRoutingSystem\obj\Debug\net48\AutoPipeRoutingSystem.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\AutoPipeRoutingSystem\obj\Debug\net48\AutoPipeRoutingSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\AutoPipeRoutingSystem\obj\Debug\net48\AutoPipeRoutingSystem.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\AutoPipeRoutingSystem\obj\Debug\net48\AutoPipeRoutingSystem.AssemblyInfo.cs
+C:\Users\user\source\repos\AutoPipeRoutingSystem\obj\Debug\net48\AutoPipeRoutingSystem.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\AutoPipeRoutingSystem\obj\Debug\net48\AutoPipeRoutingSystem.sourcelink.json

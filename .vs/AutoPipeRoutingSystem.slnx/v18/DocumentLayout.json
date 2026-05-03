@@ -1,0 +1,339 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\App.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:App.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Services\\RouteEvaluationService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\RouteEvaluationService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Services\\ConnectorExtractionService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\ConnectorExtractionService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Services\\PipeCreationService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\PipeCreationService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Services\\PipeGeometryService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\PipeGeometryService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Services\\RightHandRoutingBasisService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\RightHandRoutingBasisService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\SelectionFilters\\PipeSelectionFilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SelectionFilters\\PipeSelectionFilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\SelectionFilters\\MepConnectorElementSelectionFilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SelectionFilters\\MepConnectorElementSelectionFilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Models\\ConnectionPairKind.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\ConnectionPairKind.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Models\\RoutingBasis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\RoutingBasis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Models\\RouteEvaluationResult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\RouteEvaluationResult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Models\\RouteCandidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\RouteCandidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Models\\ConnectorPairCandidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\ConnectorPairCandidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Models\\ConnectorInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\ConnectorInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Utils\\XyzExtensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Utils\\XyzExtensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\AutoPipeRoutingSystem.addin||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AutoPipeRoutingSystem.addin||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\AutoPipeRoutingSystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AutoPipeRoutingSystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\obj\\AutoPipeRoutingSystem.csproj.nuget.dgspec.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\AutoPipeRoutingSystem.csproj.nuget.dgspec.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConnectorExtractionService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Services\\ConnectorExtractionService.cs",
+              "RelativeDocumentMoniker": "Services\\ConnectorExtractionService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Services\\ConnectorExtractionService.cs",
+              "RelativeToolTip": "Services\\ConnectorExtractionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:08:03.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PipeCreationService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Services\\PipeCreationService.cs",
+              "RelativeDocumentMoniker": "Services\\PipeCreationService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Services\\PipeCreationService.cs",
+              "RelativeToolTip": "Services\\PipeCreationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:29:04.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RouteEvaluationService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Services\\RouteEvaluationService.cs",
+              "RelativeDocumentMoniker": "Services\\RouteEvaluationService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Services\\RouteEvaluationService.cs",
+              "RelativeToolTip": "Services\\RouteEvaluationService.cs",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAAAPQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T10:54:51.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\App.cs",
+              "RelativeDocumentMoniker": "App.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\App.cs",
+              "RelativeToolTip": "App.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T08:31:39.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MepConnectorElementSelectionFilter.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\SelectionFilters\\MepConnectorElementSelectionFilter.cs",
+              "RelativeDocumentMoniker": "SelectionFilters\\MepConnectorElementSelectionFilter.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\SelectionFilters\\MepConnectorElementSelectionFilter.cs",
+              "RelativeToolTip": "SelectionFilters\\MepConnectorElementSelectionFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:07:23.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PipeGeometryService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Services\\PipeGeometryService.cs",
+              "RelativeDocumentMoniker": "Services\\PipeGeometryService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Services\\PipeGeometryService.cs",
+              "RelativeToolTip": "Services\\PipeGeometryService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T10:54:35.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RightHandRoutingBasisService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Services\\RightHandRoutingBasisService.cs",
+              "RelativeDocumentMoniker": "Services\\RightHandRoutingBasisService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Services\\RightHandRoutingBasisService.cs",
+              "RelativeToolTip": "Services\\RightHandRoutingBasisService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADgAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:07:33.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ConnectionPairKind.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Models\\ConnectionPairKind.cs",
+              "RelativeDocumentMoniker": "Models\\ConnectionPairKind.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Models\\ConnectionPairKind.cs",
+              "RelativeToolTip": "Models\\ConnectionPairKind.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:07:52.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RoutingBasis.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Models\\RoutingBasis.cs",
+              "RelativeDocumentMoniker": "Models\\RoutingBasis.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Models\\RoutingBasis.cs",
+              "RelativeToolTip": "Models\\RoutingBasis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:07:50.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ConnectorPairCandidate.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Models\\ConnectorPairCandidate.cs",
+              "RelativeDocumentMoniker": "Models\\ConnectorPairCandidate.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Models\\ConnectorPairCandidate.cs",
+              "RelativeToolTip": "Models\\ConnectorPairCandidate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:07:48.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ConnectorInfo.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Models\\ConnectorInfo.cs",
+              "RelativeDocumentMoniker": "Models\\ConnectorInfo.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Models\\ConnectorInfo.cs",
+              "RelativeToolTip": "Models\\ConnectorInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:07:47.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PipeSelectionFilter.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\SelectionFilters\\PipeSelectionFilter.cs",
+              "RelativeDocumentMoniker": "SelectionFilters\\PipeSelectionFilter.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\SelectionFilters\\PipeSelectionFilter.cs",
+              "RelativeToolTip": "SelectionFilters\\PipeSelectionFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T08:40:10.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RouteCandidate.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Models\\RouteCandidate.cs",
+              "RelativeDocumentMoniker": "Models\\RouteCandidate.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Models\\RouteCandidate.cs",
+              "RelativeToolTip": "Models\\RouteCandidate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T10:55:41.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RouteEvaluationResult.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Models\\RouteEvaluationResult.cs",
+              "RelativeDocumentMoniker": "Models\\RouteEvaluationResult.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Models\\RouteEvaluationResult.cs",
+              "RelativeToolTip": "Models\\RouteEvaluationResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T10:55:24.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "XyzExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Utils\\XyzExtensions.cs",
+              "RelativeDocumentMoniker": "Utils\\XyzExtensions.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Utils\\XyzExtensions.cs",
+              "RelativeToolTip": "Utils\\XyzExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T10:56:25.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-03T09:24:42.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AutoPipeRoutingSystem.addin",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\AutoPipeRoutingSystem.addin",
+              "RelativeDocumentMoniker": "AutoPipeRoutingSystem.addin",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\AutoPipeRoutingSystem.addin",
+              "RelativeToolTip": "AutoPipeRoutingSystem.addin",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000072|",
+              "WhenOpened": "2026-05-03T08:45:11.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AutoPipeRoutingSystem.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\AutoPipeRoutingSystem.csproj",
+              "RelativeDocumentMoniker": "AutoPipeRoutingSystem.csproj",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\AutoPipeRoutingSystem.csproj",
+              "RelativeToolTip": "AutoPipeRoutingSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-03T08:41:09.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AutoPipeRoutingSystem.csproj.nuget.dgspec.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\obj\\AutoPipeRoutingSystem.csproj.nuget.dgspec.json",
+              "RelativeDocumentMoniker": "obj\\AutoPipeRoutingSystem.csproj.nuget.dgspec.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\AutoPipeRoutingSystem\\obj\\AutoPipeRoutingSystem.csproj.nuget.dgspec.json",
+              "RelativeToolTip": "obj\\AutoPipeRoutingSystem.csproj.nuget.dgspec.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-03T08:40:00.079Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
